@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fin Hub AEC программа</title>
+    <meta
+      name="description"
+      content="Двуязычная программа мероприятия на русском и казахском языках."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__topbar">
+          <div class="language-switcher" id="language-switcher" role="group" aria-label="Переключение языка">
+            <button class="language-switcher__button" type="button" data-locale="ru">RU</button>
+            <button class="language-switcher__button" type="button" data-locale="kk">KZ</button>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__title-block">
+            <h1 class="hero__title" id="page-title"></h1>
+          </div>
+
+          <dl class="meta-grid">
+            <div class="meta-card">
+              <dt class="meta-card__label" id="place-label"></dt>
+              <dd class="meta-card__value" id="place-value"></dd>
+            </div>
+
+            <div class="meta-card">
+              <dt class="meta-card__label" id="date-label"></dt>
+              <dd class="meta-card__value" id="date-value"></dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <main>
+        <section class="program-section">
+          <ol class="timeline" id="timeline"></ol>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
